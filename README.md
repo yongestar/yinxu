@@ -2,7 +2,7 @@
 
 分享文件前，先在 Windows 电脑上检查隐私风险，再按用途生成脱敏副本。文件在本地处理，无需上传。
 
-**[下载 Windows x64 便携版](https://github.com/yongestar/yinxu/releases/latest/download/Yinxu-1.15.exe)** · [版本说明](https://github.com/yongestar/yinxu/releases) · [使用指南](使用指南.md) · [观看宣传片](宣传片-30秒优化版-v2.mp4)
+**[下载 Windows x64 便携版](https://github.com/yongestar/yinxu/releases/latest/download/Yinxu-1.15.exe)** · [版本说明](https://github.com/yongestar/yinxu/releases) · [使用指南](使用指南.md) · [观看宣传片](https://github.com/yongestar/yinxu/releases/download/v1.15/隐序-Veo五大功能版-Remotion配乐-30秒优化版-v2.mp4)
 
 ![隐序桌面版](https://folio-project-space.pages.dev/assets/yinxu/ui.png)
 
